@@ -1,0 +1,38 @@
+/* styles.css */
+#canvas {
+  max-width: 100%;
+  height: auto;
+  background: #111;
+}
+
+.card .form-text {
+  font-size: 0.85rem;
+}
+
+.badge.fs-6 {
+  min-width: 42px;
+  text-align: center;
+}
+
+footer .container {
+  gap: .75rem;
+}
+
+/* Lista compacta para últimos 5 */
+.last5 {
+  margin-top:.5rem;
+}
+.last5 .item {
+  display:flex; align-items:center; justify-content:space-between;
+  padding:.35rem .6rem; border:1px solid #2b3138; border-radius:.6rem;
+  background:#1b1f24; margin-bottom:.4rem;
+  font-size:.92rem;
+}
+.last5 .left { display:flex; align-items:center; gap:.5rem; }
+.badge-soft-xs {
+  background:#343b43; border:1px solid #3f464f; color:#fff; 
+  padding:.2rem .45rem; border-radius:.5rem; font-weight:600; font-size:.8rem;
+}
+.time-dim { color:#9aa3ad; }
+
+
